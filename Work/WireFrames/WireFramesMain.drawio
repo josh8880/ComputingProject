@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net" modified="2026-12-02T09:32:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="clearpath-wireframes" name="ClearPath Wireframes">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- SETTINGS SCREEN -->
+        <mxCell id="s-frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="400" height="790" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-header" value="☰&#xa;CLEARPATH&#xa;Settings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;align=center;verticalAlign=middle;fontStyle=1;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="55" y="55" width="370" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-account" value="ACCOUNT&#xa;Profile information                         &gt;&#xa;Change password                         &gt;&#xa;Notification preferences             &gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=left;verticalAlign=middle;spacingLeft=12;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="65" y="180" width="350" height="155" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-prefs" value="APP PREFERENCES&#xa;Theme:   Light   /   Dark   /   System&#xa;Daily reminder time                 &gt;&#xa;Motivational messages       [ON/OFF]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=left;verticalAlign=middle;spacingLeft=12;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="65" y="355" width="350" height="165" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-about" value="ABOUT&#xa;App version&#xa;Privacy policy                             &gt;&#xa;Terms of use                                &gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=left;verticalAlign=middle;spacingLeft=12;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="65" y="540" width="350" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-logout" value="LOG OUT" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;align=center;verticalAlign=middle;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="65" y="690" width="350" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-nav" value="Home       Progress       Milestones       Settings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="55" y="760" width="370" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- MOTIVATION SCREEN -->
+        <mxCell id="m-frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="550" y="40" width="400" height="790" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-header" value="☰&#xa;CLEARPATH&#xa;Motivation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;align=center;verticalAlign=middle;fontStyle=1;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="565" y="55" width="370" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-hero" value="DAILY MOTIVATION&#xa;&#xa;You’re making a difference!&#xa;Every day is a step towards a healthier you." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=center;verticalAlign=middle;fontSize=15;" vertex="1" parent="1">
+          <mxGeometry x="575" y="180" width="350" height="180" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-quotes" value="INSPIRATIONAL QUOTE&#xa;“Progress, not perfection.”&#xa;&#xa;Previous     •  •  •     Next" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=center;verticalAlign=middle;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="575" y="380" width="350" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-why" value="YOUR WHY&#xa;A healthier, happier future.                 &gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=left;verticalAlign=middle;spacingLeft=12;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="575" y="525" width="350" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-encourage" value="TODAY’S ENCOURAGEMENT&#xa;Stay strong. You’re doing great." style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=center;verticalAlign=middle;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="575" y="635" width="350" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="m-nav" value="Home       Progress       Milestones       Settings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="565" y="760" width="370" height="55" as="geometry"/>
+        </mxCell>
+
+        <!-- MY LOGS SCREEN -->
+        <mxCell id="l-frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="40" width="400" height="790" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-header" value="☰&#xa;CLEARPATH&#xa;My Logs" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;align=center;verticalAlign=middle;fontStyle=1;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="1075" y="55" width="370" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-filters" value="ALL  |  CHECK-INS  |  URGES  |  MILESTONES" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1085" y="180" width="350" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-title" value="YOUR ACTIVITY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#555555;align=left;verticalAlign=middle;spacingLeft=12;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1085" y="255" width="350" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-entry1" value="DAILY CHECK-IN&#xa;Date and time&#xa;Mood / energy / optional notes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#777777;align=left;verticalAlign=middle;spacingLeft=12;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="310" width="330" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-entry2" value="MILESTONE ACHIEVED&#xa;Date and time&#xa;Milestone description" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#777777;align=left;verticalAlign=middle;spacingLeft=12;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="405" width="330" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-entry3" value="LOGGED URGE&#xa;Date and time&#xa;Intensity / trigger / optional notes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#777777;align=left;verticalAlign=middle;spacingLeft=12;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="500" width="330" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-entry4" value="DAILY CHECK-IN&#xa;Date and time&#xa;Mood / energy / optional notes" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#777777;align=left;verticalAlign=middle;spacingLeft=12;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="595" width="330" height="85" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-history" value="VIEW FULL HISTORY" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;align=center;verticalAlign=middle;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1095" y="695" width="330" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="l-nav" value="Home       Progress       Milestones       Settings" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#222222;align=center;verticalAlign=middle;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1075" y="760" width="370" height="55" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
